@@ -1,0 +1,26 @@
+{
+  "name": "ChatMessage",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "string",
+      "description": "The message content"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "user",
+        "assistant"
+      ],
+      "description": "Who sent the message"
+    },
+    "conversation_id": {
+      "type": "string",
+      "description": "ID to group messages in a conversation"
+    }
+  },
+  "required": [
+    "content",
+    "role"
+  ]
+}
